@@ -8,11 +8,22 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://devashiah.netlify.app"><img src="https://img.shields.io/badge/Live_Portfolio-devashiah.netlify.app-0F172A?style=for-the-badge&logo=netlify&logoColor=38BDF8&labelColor=090B0E" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/devashish-kumar-155663255/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA&labelColor=090B0E" alt="LinkedIn" /></a>
-  <a href="mailto:devashishufraul@gmail.com"><img src="https://img.shields.io/badge/Email-devashishufraul%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=090B0E" alt="Email" /></a>
-</p>
+<table>
+  <tr>
+    <td width="195" align="center" valign="middle">
+      <img src="./assets/profile.png" width="170" alt="Devashish Kumar" />
+    </td>
+    <td valign="middle">
+      <h3>Hi, I'm Devashish Kumar 👋</h3>
+      <p><b>Cloud, DevOps &amp; Full-Stack Engineer</b> building reliable production web platforms and automating the cloud infrastructure that runs them.</p>
+      <p>
+        <a href="https://devashiah.netlify.app"><img src="https://img.shields.io/badge/Live_Portfolio-devashiah.netlify.app-0F172A?style=for-the-badge&logo=netlify&logoColor=38BDF8&labelColor=090B0E" alt="Portfolio" /></a>
+        <a href="https://www.linkedin.com/in/devashish-kumar-155663255/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA&labelColor=090B0E" alt="LinkedIn" /></a>
+        <a href="mailto:devashishufraul@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=090B0E" alt="Email" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
