@@ -1,22 +1,20 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Devashish Kumar — Cloud, DevOps & Full-Stack Engineer" />
+</p>
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B0E,50:1E1B4B,100:0F172A&height=180&section=header&text=Devashish%20Kumar&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Cloud%2C%20DevOps%20%26%20Full-Stack%20Engineer&descAlignY=58&descSize=17&descColor=94A3B8" width="100%" alt="Devashish Kumar Header" />
+<p align="center">
+  <a href="https://devashiah.netlify.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=18&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=640&lines=Operating+AWS+EKS%2C+Docker+%26+CI%2FCD+in+Production;Building+Full-Stack+Systems+with+React%2C+Django+%26+FastAPI;Automating+Infra+with+Terraform%2C+Ansible+%26+ArgoCD;Integrating+DevSecOps%2C+Observability+%26+MCP+Workflows" alt="Role Typing Animation" />
+  </a>
+</p>
 
-<!-- Dynamic Role Sub-header -->
-<a href="https://devashiah.netlify.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=18&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=640&lines=Operating+AWS+EKS%2C+Docker+%26+CI%2FCD+in+Production;Building+Full-Stack+Systems+with+React%2C+Django+%26+FastAPI;Automating+Infra+with+Terraform%2C+Ansible+%26+ArgoCD;Integrating+DevSecOps%2C+Observability+%26+MCP+Workflows" alt="Typing SVG" />
-</a>
+<p align="center">
+  <a href="https://devashiah.netlify.app"><img src="https://img.shields.io/badge/Live_Portfolio-devashiah.netlify.app-0F172A?style=for-the-badge&logo=netlify&logoColor=38BDF8&labelColor=090B0E" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/devashish-kumar-155663255/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA&labelColor=090B0E" alt="LinkedIn" /></a>
+  <a href="mailto:devashishufraul@gmail.com"><img src="https://img.shields.io/badge/Email-devashishufraul%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=090B0E" alt="Email" /></a>
+</p>
 
-<br />
-
-[![Portfolio](https://img.shields.io/badge/Live_Portfolio-devashiah.netlify.app-0F172A?style=for-the-badge&logo=netlify&logoColor=38BDF8&labelColor=090B0E)](https://devashiah.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA&labelColor=090B0E)](https://www.linkedin.com/in/devashish-kumar-155663255/)
-[![Email](https://img.shields.io/badge/Email-devashishufraul%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=090B0E)](mailto:devashishufraul@gmail.com)
-
-</div>
-
-<br />
+---
 
 ### ⚡ Engineering Focus
 
@@ -45,45 +43,40 @@
 
 ### 🛠️ Technical Stack
 
-<div align="center">
+<p align="center">
+  <b>Cloud &amp; Containers</b><br />
+  <img src="https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Google_Cloud-0D1117?style=for-the-badge&logo=googlecloud&logoColor=4285F4" alt="GCP" />
+  <img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-0D1117?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Helm-0D1117?style=for-the-badge&logo=helm&logoColor=818CF8" alt="Helm" />
+</p>
 
-**Cloud & Containers**
-<br />
-![AWS](https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
-![GCP](https://img.shields.io/badge/Google_Cloud-0D1117?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0D1117?style=for-the-badge&logo=kubernetes&logoColor=326CE5)
-![Helm](https://img.shields.io/badge/Helm-0D1117?style=for-the-badge&logo=helm&logoColor=818CF8)
+<p align="center">
+  <b>IaC, CI/CD &amp; Observability</b><br />
+  <img src="https://img.shields.io/badge/Terraform-0D1117?style=for-the-badge&logo=terraform&logoColor=844FBA" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Ansible-0D1117?style=for-the-badge&logo=ansible&logoColor=EE0000" alt="Ansible" />
+  <img src="https://img.shields.io/badge/Jenkins-0D1117?style=for-the-badge&logo=jenkins&logoColor=D24939" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/GitLab_CI-0D1117?style=for-the-badge&logo=gitlab&logoColor=FC6D26" alt="GitLab CI" />
+  <img src="https://img.shields.io/badge/ArgoCD-0D1117?style=for-the-badge&logo=argo&logoColor=EF7B4D" alt="ArgoCD" />
+  <img src="https://img.shields.io/badge/SonarQube-0D1117?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD" alt="SonarQube" />
+  <img src="https://img.shields.io/badge/Prometheus-0D1117?style=for-the-badge&logo=prometheus&logoColor=E6522C" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Grafana-0D1117?style=for-the-badge&logo=grafana&logoColor=F46800" alt="Grafana" />
+  <img src="https://img.shields.io/badge/ELK_Stack-0D1117?style=for-the-badge&logo=elasticsearch&logoColor=00BFB3" alt="ELK Stack" />
+  <img src="https://img.shields.io/badge/Linux_%26_Bash-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux and Bash" />
+</p>
 
-<br />
-
-**IaC, CI/CD & Observability**
-<br />
-![Terraform](https://img.shields.io/badge/Terraform-0D1117?style=for-the-badge&logo=terraform&logoColor=844FBA)
-![Ansible](https://img.shields.io/badge/Ansible-0D1117?style=for-the-badge&logo=ansible&logoColor=EE0000)
-![Jenkins](https://img.shields.io/badge/Jenkins-0D1117?style=for-the-badge&logo=jenkins&logoColor=D24939)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-0D1117?style=for-the-badge&logo=gitlab&logoColor=FC6D26)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-0D1117?style=for-the-badge&logo=argo&logoColor=EF7B4D)
-![SonarQube](https://img.shields.io/badge/SonarQube-0D1117?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD)
-![Prometheus](https://img.shields.io/badge/Prometheus-0D1117?style=for-the-badge&logo=prometheus&logoColor=E6522C)
-![Grafana](https://img.shields.io/badge/Grafana-0D1117?style=for-the-badge&logo=grafana&logoColor=F46800)
-![Elasticsearch](https://img.shields.io/badge/ELK_Stack-0D1117?style=for-the-badge&logo=elasticsearch&logoColor=00BFB3)
-![Linux](https://img.shields.io/badge/Linux_%26_Bash-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
-
-<br />
-
-**Full-Stack, Databases & AI**
-<br />
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![Django](https://img.shields.io/badge/Django_&_DRF-0D1117?style=for-the-badge&logo=django&logoColor=10B981)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-![React](https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
-![Redis](https://img.shields.io/badge/Redis_&_Celery-0D1117?style=for-the-badge&logo=redis&logoColor=EF4444)
-
-</div>
+<p align="center">
+  <b>Full-Stack, Databases &amp; AI</b><br />
+  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Django_%26_DRF-0D1117?style=for-the-badge&logo=django&logoColor=10B981" alt="Django" />
+  <img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=60A5FA" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis_%26_Celery-0D1117?style=for-the-badge&logo=redis&logoColor=EF4444" alt="Redis and Celery" />
+</p>
 
 ---
 
@@ -125,19 +118,12 @@
 
 ---
 
-### 📊 GitHub Activity & Metrics
+### 📊 Contribution Streak
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=devashish113&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=38BDF8&currStreakLabel=818CF8" alt="Devashish GitHub Streak" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=devashish113&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=38BDF8" height="165" alt="Devashish GitHub Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=devashish113&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=38BDF8&currStreakLabel=818CF8" height="165" alt="Devashish GitHub Streak" />
-
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=devashish113&theme=tokyo-night&bg_color=0D1117&color=94A3B8&line=818CF8&point=38BDF8&area=true&hide_border=true" width="96%" alt="Devashish Contribution Graph" />
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B0E,50:1E1B4B,100:0F172A&height=90&section=footer" width="100%" alt="Footer Banner" />
-</div>
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Devashish Kumar Footer" />
+</p>
